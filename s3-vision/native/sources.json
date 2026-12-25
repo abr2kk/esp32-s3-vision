@@ -1,0 +1,94 @@
+{
+  "idf": {
+    "url": "https://codeload.github.com/espressif/esp-idf/tar.gz/refs/tags/v5.5.4",
+    "sha256": "f3c19ffad49da55e8d91c5dc519cf95937fae47b76984b3bebeae0664ed9f450"
+  },
+  "micropython-1.29.0": {
+    "url": "https://codeload.github.com/micropython/micropython/zip/refs/tags/v1.29.0",
+    "sha256": "9bed6fcd034e318cf089019e0e5cfb0525c8f2f89b5323b7baf61b18696c0ae9"
+  },
+  "micropython-camera-API-0.8.0": {
+    "url": "https://codeload.github.com/cnadler86/micropython-camera-API/zip/refs/tags/v0.8.0",
+    "sha256": "9e19853d5b69dc15c4bee4376b3667d6c2f99d002575bf2087b86d8fa250eeaa"
+  },
+  "components/esp32-camera": {
+    "url": "https://codeload.github.com/espressif/esp32-camera/zip/refs/tags/v2.2.0",
+    "sha256": "7dd08c1bd9a523fdfcbaac76f9400bfa3056f6b5044c8c6bcbda586b7e9076d1"
+  },
+  "components/espressif__esp_jpeg": {
+    "url": "https://components-file.espressif.com/components/espressif/esp_jpeg/1.3.1/espressif__esp_jpeg-v1.3.1.zip",
+    "sha256": "d8e6176784a9c6caa9611ad116629afb8a0cf235ab1645beea09c6eb53f8dea8"
+  },
+  "idf/components/bootloader/subproject/components/micro-ecc/micro-ecc": {
+    "url": "https://codeload.github.com/kmackay/micro-ecc/tar.gz/24c60e243580c7868f4334a1ba3123481fe1aa48",
+    "sha256": "e3f5830c8a1c25d5db4d514b703616cc9384ebff7169b3503080ef97213b3d9c"
+  },
+  "idf/components/spiffs/spiffs": {
+    "url": "https://codeload.github.com/pellepl/spiffs/tar.gz/0dbb3f71c5f6fae3747a9d935372773762baf852",
+    "sha256": "ad2f6bd71024d8aa917b860fc0e1e242c10984219ed3460be09a375803a72517"
+  },
+  "idf/components/json/cJSON": {
+    "url": "https://codeload.github.com/DaveGamble/cJSON/tar.gz/c859b25da02955fef659d658b8f324b5cde87be3",
+    "sha256": "880a86445ad5cf38f877bac31198268d8fac5d2ce996ebf55d3066a4109ddd8d"
+  },
+  "idf/components/mbedtls/mbedtls": {
+    "url": "https://codeload.github.com/espressif/mbedtls/tar.gz/ffb280bb63c78bfec1e1ab55040671768c85c923",
+    "sha256": "4b6695d89dadda026c856b9548e7933dee34b8c650dea3a129ce1ed98d091f87"
+  },
+  "idf/components/lwip/lwip": {
+    "url": "https://codeload.github.com/espressif/esp-lwip/tar.gz/fd432e4ee2cfb7f7f1c7eb7227e0173412e7b84e",
+    "sha256": "99edee6321fc4e77d279a22313013085ca0c4d90b82ca6f1f79bde6d8aae7780"
+  },
+  "idf/components/mqtt/esp-mqtt": {
+    "url": "https://codeload.github.com/espressif/esp-mqtt/tar.gz/6af4446a48ea7fa54948edc4e62277ed70abb6e1",
+    "sha256": "29166d1e9c00267e73f3bb525ce921ad4ab80eb349ba1203e3a4d1a402b5e7eb"
+  },
+  "idf/components/protobuf-c/protobuf-c": {
+    "url": "https://codeload.github.com/protobuf-c/protobuf-c/tar.gz/abc67a11c6db271bedbb9f58be85d6f4e2ea8389",
+    "sha256": "6f41b467d7b7242bb201f6466ba433f6eab943e2b6fc53bb753340632c9e45e2"
+  },
+  "idf/components/unity/unity": {
+    "url": "https://codeload.github.com/ThrowTheSwitch/Unity/tar.gz/bf560290f6020737eafaa8b5cbd2177c3956c03f",
+    "sha256": "441fae1f1e49f545a871508bf096f50c69e602a9df54ef8a8a4972f52389b77e"
+  },
+  "idf/components/bt/host/nimble/nimble": {
+    "url": "https://codeload.github.com/espressif/esp-nimble/tar.gz/5c1a43ca3d205c3d5183e57dedce335fb6a81155",
+    "sha256": "f25b9158cac426e3bab432ea9d20074da094d2040d4c30ff89f157075a6c3e9c"
+  },
+  "idf/components/esp_wifi/lib": {
+    "url": "https://codeload.github.com/espressif/esp32-wifi-lib/tar.gz/b87cce81803b85c3639fb14bac6c24cff6d0fbad",
+    "sha256": "b6c6fbf7236fbae4027e9ac3a5d487e2826e1d15f2c870fa910388e3c642fe35"
+  },
+  "idf/components/bt/controller/lib_esp32c3_family": {
+    "url": "https://codeload.github.com/espressif/esp32c3-bt-lib/tar.gz/ebd6043a8e3c3bbde45ee483895303b9c1229ab5",
+    "sha256": "4edeb0f665b572d32755b6143d7e9b6e1acc2688b6fe9ee8204736c77db03ca1"
+  },
+  "idf/components/esp_phy/lib": {
+    "url": "https://codeload.github.com/espressif/esp-phy-lib/tar.gz/3d57415af6e4c92eff2c4c3463e20a51d7340aba",
+    "sha256": "ef292b609b566d6a3858e6562f05c06b0c798887c3d920b2fd2496a4da243b6f"
+  },
+  "idf/components/heap/tlsf": {
+    "url": "https://codeload.github.com/espressif/tlsf/tar.gz/2867f6883a12920b1969ff9624c0ab0e4185c2ce",
+    "sha256": "a9dcb699a671b496bfb6a457bf750de25186a6a412f0602c6182ba67f248b536"
+  },
+  "idf/components/esp_coex/lib": {
+    "url": "https://codeload.github.com/espressif/esp-coex-lib/tar.gz/ee5cd79583c02f23e43e62931ffb55f5a4992d0f",
+    "sha256": "5d6853117d454306850461241b4f08007d9c628d3ecbe44ce59ca9c905492bb9"
+  },
+  "micropython-1.29.0/lib/berkeley-db-1.xx": {
+    "url": "https://codeload.github.com/micropython/berkeley-db-1.xx/tar.gz/0f3bb6947c2f57233916dccd7bb425d7bf86e5a6",
+    "sha256": "beb27610d5279942b572f2abe0523d2b7db867cee417a90f4b56fb784ee46420"
+  },
+  "micropython-1.29.0/lib/micropython-lib": {
+    "url": "https://codeload.github.com/micropython/micropython-lib/tar.gz/ee4bb8ff139e24c42b739935fbd8ec7c4d061e02",
+    "sha256": "dda1a9e4e8388a13799df03aa5d8a3899d66f15d03032fdfedfaae173ffb06ab"
+  },
+  "components/espressif__tinyusb": {
+    "url": "https://codeload.github.com/micropython/tinyusb-espressif/tar.gz/e4c0ec3caab3d9c25374de7047653b9ced8f14ff",
+    "sha256": "1d5fada0faaba645af20d66efc71c00c23476d98ee10347c37c42242c846ac0f"
+  },
+  "components/espressif__mdns": {
+    "url": "https://components-file.espressif.com/components/espressif/mdns/1.3.2/espressif__mdns-v1.3.2.zip",
+    "sha256": "610beaca7550b91f74bc95196cf7de22631677cbaaae88920347e0e403c6f148"
+  }
+}

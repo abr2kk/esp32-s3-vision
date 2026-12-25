@@ -1,0 +1,5 @@
+private/
+sdkconfig
+sdkconfig.old
+build/
+*.bin

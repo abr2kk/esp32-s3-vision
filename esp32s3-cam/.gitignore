@@ -1,0 +1,5 @@
+private/
+CameraWeb/secrets.h
+__pycache__/
+edge/sdkconfig
+edge/sdkconfig.old
